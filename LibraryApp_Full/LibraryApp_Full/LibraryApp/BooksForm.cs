@@ -17,6 +17,17 @@ namespace LibraryApp
 
         private async void BooksForm_Load(object sender, EventArgs e)
         {
+            cb_Category.Items.Clear();
+
+            cb_Category.Items.Add("Romance");
+            cb_Category.Items.Add("Horror");
+            cb_Category.Items.Add("Science Fiction");
+            cb_Category.Items.Add("Mystery");
+            cb_Category.Items.Add("Drama");
+            cb_Category.Items.Add("Educational");
+            cb_Category.Items.Add("Kids");
+            cb_Category.Items.Add("Psychology");
+
             await LoadBooks();
         }
 
@@ -68,9 +79,9 @@ namespace LibraryApp
 
         private async void btnAdd_Click(object sender, EventArgs e)
         {
-            if (txtTitle.Text.Trim() == "" || txtAuthor.Text.Trim() == "")
+            if (txtTitle.Text == "" || txtAuthor.Text == "" || txt_Quantity.Text == "" || cb_Category.Text == "")
             {
-                MessageBox.Show("Please fill in title and author.");
+                MessageBox.Show("Please fill in all fields.");
                 return;
             }
 
@@ -80,10 +91,10 @@ namespace LibraryApp
                 {
                     var book = new
                     {
-                        title = txtTitle.Text.Trim(),
-                        author = txtAuthor.Text.Trim(),
-                        category = "General",
-                        quantity = 1
+                        title = txtTitle.Text,
+                        author = txtAuthor.Text,
+                        category = cb_Category.Text,
+                        quantity = int.Parse(txt_Quantity.Text)
                     };
 
                     string json = JsonSerializer.Serialize(book);
@@ -103,17 +114,23 @@ namespace LibraryApp
                     }
                 }
             }
-            catch
+            catch (Exception ex)
             {
-                MessageBox.Show("Could not connect to the backend. Make sure the backend is running.");
+                MessageBox.Show(ex.Message);
             }
         }
 
         private async void btnUpdate_Click(object sender, EventArgs e)
         {
-            if (txtId.Text.Trim() == "")
+            if (txtId.Text == "")
             {
                 MessageBox.Show("Please select a book first.");
+                return;
+            }
+
+            if (txtTitle.Text == "" || txtAuthor.Text == "" || txt_Quantity.Text == "" || cb_Category.Text == "")
+            {
+                MessageBox.Show("Please fill in all fields.");
                 return;
             }
 
@@ -123,17 +140,17 @@ namespace LibraryApp
                 {
                     var book = new
                     {
-                        id = int.Parse(txtId.Text.Trim()),
-                        title = txtTitle.Text.Trim(),
-                        author = txtAuthor.Text.Trim(),
-                        category = "General",
-                        quantity = 1
+                        id = int.Parse(txtId.Text),
+                        title = txtTitle.Text,
+                        author = txtAuthor.Text,
+                        category = cb_Category.Text,
+                        quantity = int.Parse(txt_Quantity.Text)
                     };
 
                     string json = JsonSerializer.Serialize(book);
                     StringContent content = new StringContent(json, Encoding.UTF8, "application/json");
 
-                    HttpResponseMessage response = await client.PutAsync(ApiConfig.BaseUrl + "Books/" + txtId.Text.Trim(), content);
+                    HttpResponseMessage response = await client.PutAsync(ApiConfig.BaseUrl + "Books/" + txtId.Text, content);
 
                     if (response.IsSuccessStatusCode)
                     {
@@ -143,13 +160,14 @@ namespace LibraryApp
                     }
                     else
                     {
-                        MessageBox.Show("Book was not updated.");
+                        string error = await response.Content.ReadAsStringAsync();
+                        MessageBox.Show("Book was not updated.\n" + error);
                     }
                 }
             }
-            catch
+            catch (Exception ex)
             {
-                MessageBox.Show("Could not connect to the backend. Make sure the backend is running.");
+                MessageBox.Show(ex.Message);
             }
         }
 
@@ -197,7 +215,7 @@ namespace LibraryApp
 
         private async void btnSearch_Click(object sender, EventArgs e)
         {
-            if (txtTitle.Text.Trim() == "")
+            if (string.IsNullOrEmpty(txtTitle.Text))
             {
                 MessageBox.Show("Enter a title, author, or category to search.");
                 return;
@@ -207,7 +225,7 @@ namespace LibraryApp
             {
                 using (HttpClient client = new HttpClient())
                 {
-                    string searchText = Uri.EscapeDataString(txtTitle.Text.Trim());
+                    string searchText = Uri.EscapeDataString(txtTitle.Text);
 
                     HttpResponseMessage response = await client.GetAsync(ApiConfig.BaseUrl + "Books/search/" + searchText);
 
@@ -259,6 +277,8 @@ namespace LibraryApp
             txtId.Clear();
             txtTitle.Clear();
             txtAuthor.Clear();
+            txt_Quantity.Clear();
+            cb_Category.SelectedIndex = -1;
         }
 
         private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
@@ -270,6 +290,8 @@ namespace LibraryApp
                 txtId.Text = row.Cells["Id"].Value?.ToString();
                 txtTitle.Text = row.Cells["Title"].Value?.ToString();
                 txtAuthor.Text = row.Cells["Author"].Value?.ToString();
+                cb_Category.Text = row.Cells["Category"].Value?.ToString();
+                txt_Quantity.Text = row.Cells["Quantity"].Value?.ToString();
             }
         }
     }

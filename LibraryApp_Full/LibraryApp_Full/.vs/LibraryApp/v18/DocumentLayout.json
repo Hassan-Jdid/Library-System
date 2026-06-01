@@ -3,24 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\apiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\apiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\libraryapp\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\libraryapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapp_full\\libraryapp_full\\libraryapp\\apiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\apiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,62 +42,96 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Borrow.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\Borrow.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Borrow.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\Borrow.cs [Design]",
+              "RelativeToolTip": "LibraryApp\\Borrow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T20:10:14.912Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Borrow.cs",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\Borrow.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Borrow.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\Borrow.cs",
+              "RelativeToolTip": "LibraryApp\\Borrow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:46:02.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BooksForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\BooksForm.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\BooksForm.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\BooksForm.cs [Design]",
+              "RelativeToolTip": "LibraryApp\\BooksForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:05:41.813Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "MainForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\MainForm.cs",
               "RelativeDocumentMoniker": "LibraryApp\\MainForm.cs",
               "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\MainForm.cs [Design]",
               "RelativeToolTip": "LibraryApp\\MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:56:20.305Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-05-31T17:56:20.305Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\MainForm.cs",
               "RelativeDocumentMoniker": "LibraryApp\\MainForm.cs",
               "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\MainForm.cs",
               "RelativeToolTip": "LibraryApp\\MainForm.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwB8AAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:04:22.932Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T17:04:22.932Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "BooksForm.cs",
               "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\BooksForm.cs",
               "RelativeDocumentMoniker": "LibraryApp\\BooksForm.cs",
               "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\BooksForm.cs",
               "RelativeToolTip": "LibraryApp\\BooksForm.cs",
-              "ViewState": "AgIAAOgAAAAAAAAAAAAAwBMBAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAB4BAAAAAAAAAAAAwCcBAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-31T16:45:59.785Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "LoginForm.cs",
               "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\LoginForm.cs",
               "RelativeDocumentMoniker": "LibraryApp\\LoginForm.cs",
               "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\LoginForm.cs",
               "RelativeToolTip": "LibraryApp\\LoginForm.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAuwCAAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwCAAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T16:44:46.696Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:44:46.696Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "ApiConfig.cs",
               "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryApp_Full\\LibraryApp_Full\\LibraryApp\\ApiConfig.cs",
               "RelativeDocumentMoniker": "LibraryApp\\ApiConfig.cs",
@@ -93,8 +139,7 @@
               "RelativeToolTip": "LibraryApp\\ApiConfig.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T16:10:02.994Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T16:10:02.994Z"
             }
           ]
         }

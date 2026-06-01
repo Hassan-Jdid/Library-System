@@ -535,7 +535,7 @@
             "format": "int32"
           },
           "title": {
-            "maxLength": 20,
+            "maxLength": 50,
             "type": "string"
           },
           "author": {

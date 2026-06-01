@@ -3,36 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Migrations\\20260601202106_Fixing some stuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryAPI\\Migrations\\20260601202106_Fixing some stuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\models\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\models\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Migrations\\20260531173630_database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryAPI\\Migrations\\20260531173630_database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|c:\\users\\qscuser\\desktop\\full library system\\libraryapi\\libraryapi\\controllers\\borrowrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\controllers\\borrowrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,11 +42,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260601202106_Fixing some stuff.cs",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Migrations\\20260601202106_Fixing some stuff.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Migrations\\20260601202106_Fixing some stuff.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Migrations\\20260601202106_Fixing some stuff.cs",
+              "RelativeToolTip": "LibraryAPI\\Migrations\\20260601202106_Fixing some stuff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T20:21:06.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryAPI\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T20:18:56.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Controllers\\BorrowController.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Controllers\\BorrowController.cs",
+              "RelativeToolTip": "LibraryAPI\\Controllers\\BorrowController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:49:51.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibraryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Data\\LibraryDbContext.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Data\\LibraryDbContext.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Data\\LibraryDbContext.cs",
+              "RelativeToolTip": "LibraryAPI\\Data\\LibraryDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:47:36.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Borrow.cs",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\Borrow.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Models\\Borrow.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\Borrow.cs",
+              "RelativeToolTip": "LibraryAPI\\Models\\Borrow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:46:52.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryAPI\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:40:40.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "UsersController.cs",
               "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "LibraryAPI\\Controllers\\UsersController.cs",
@@ -54,51 +132,11 @@
               "RelativeToolTip": "LibraryAPI\\Controllers\\UsersController.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAAwDgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T18:14:42.87Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T18:14:42.87Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "LibraryAPI\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Properties\\launchSettings.json",
-              "RelativeToolTip": "LibraryAPI\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-31T17:44:45.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Program.cs",
-              "RelativeDocumentMoniker": "LibraryAPI\\Program.cs",
-              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Program.cs",
-              "RelativeToolTip": "LibraryAPI\\Program.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAADwvygAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:43:02.342Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "20260531173630_database.cs",
-              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Migrations\\20260531173630_database.cs",
-              "RelativeDocumentMoniker": "LibraryAPI\\Migrations\\20260531173630_database.cs",
-              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Migrations\\20260531173630_database.cs",
-              "RelativeToolTip": "LibraryAPI\\Migrations\\20260531173630_database.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:36:31.202Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\appsettings.json",
               "RelativeDocumentMoniker": "LibraryAPI\\appsettings.json",
@@ -106,45 +144,7 @@
               "RelativeToolTip": "LibraryAPI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-31T17:31:48.161Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\User.cs",
-              "RelativeDocumentMoniker": "LibraryAPI\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\User.cs",
-              "RelativeToolTip": "LibraryAPI\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:31:41.292Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BorrowRecord.cs",
-              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\BorrowRecord.cs",
-              "RelativeDocumentMoniker": "LibraryAPI\\Models\\BorrowRecord.cs",
-              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Models\\BorrowRecord.cs",
-              "RelativeToolTip": "LibraryAPI\\Models\\BorrowRecord.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:31:05.534Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BorrowRecordsController.cs",
-              "DocumentMoniker": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Controllers\\BorrowRecordsController.cs",
-              "RelativeDocumentMoniker": "LibraryAPI\\Controllers\\BorrowRecordsController.cs",
-              "ToolTip": "C:\\Users\\QSCUser\\Desktop\\Full Library System\\LibraryAPI\\LibraryAPI\\Controllers\\BorrowRecordsController.cs",
-              "RelativeToolTip": "LibraryAPI\\Controllers\\BorrowRecordsController.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAmwBYAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:27:34.359Z"
+              "WhenOpened": "2026-05-31T17:31:48.161Z"
             }
           ]
         }

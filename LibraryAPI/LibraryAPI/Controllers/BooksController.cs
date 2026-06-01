@@ -45,23 +45,23 @@ namespace LibraryAPI.Controllers
         }
 
         [HttpPut("{id}")]
-        public IActionResult UpdateBook(int id, Book book)
+        public IActionResult UpdateBook(int id, Book updatedBook)
         {
-            Book existingBook = _context.Books.Find(id);
+            Book book = _context.Books.FirstOrDefault(b => b.Id == id);
 
-            if (existingBook == null)
+            if (book == null)
             {
                 return NotFound();
             }
 
-            existingBook.Title = book.Title;
-            existingBook.Author = book.Author;
-            existingBook.Category = book.Category;
-            existingBook.Quantity = book.Quantity;
+            book.Title = updatedBook.Title;
+            book.Author = updatedBook.Author;
+            book.Category = updatedBook.Category;
+            book.Quantity = updatedBook.Quantity;
 
             _context.SaveChanges();
 
-            return Ok(existingBook);
+            return Ok(book);
         }
 
         [HttpDelete("{id}")]

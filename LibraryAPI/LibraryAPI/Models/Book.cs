@@ -6,7 +6,7 @@ namespace LibraryAPI.Models
     {
         [Key]
         public int Id { get; set; }
-        [Required, MaxLength(20)]
+        [Required, MaxLength(50)]
         public string Title { get; set; }
       
         public string Author { get; set; }

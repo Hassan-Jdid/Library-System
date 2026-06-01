@@ -318,3 +318,4 @@ C:\Users\QSCUser\Desktop\Full Library System\LibraryAPI\LibraryAPI\obj\Debug\net
 C:\Users\QSCUser\Desktop\Full Library System\LibraryAPI\LibraryAPI\obj\Debug\net10.0\LibraryAPI.pdb
 C:\Users\QSCUser\Desktop\Full Library System\LibraryAPI\LibraryAPI\obj\Debug\net10.0\LibraryAPI.genruntimeconfig.cache
 C:\Users\QSCUser\Desktop\Full Library System\LibraryAPI\LibraryAPI\obj\Debug\net10.0\ref\LibraryAPI.dll
+C:\Users\QSCUser\Desktop\Full Library System\LibraryAPI\LibraryAPI\obj\Debug\net10.0\LibraryAPI.sourcelink.json

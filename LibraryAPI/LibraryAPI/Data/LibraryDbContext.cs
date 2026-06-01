@@ -13,8 +13,6 @@ namespace LibraryAPI.Data
 
         public DbSet<User> Users { get; set; }
 
-        public DbSet<Reader> Readers { get; set; }
-
-        public DbSet<BorrowRecord> BorrowRecords { get; set; }
-    }
+        public DbSet<Borrow> Borrow { get; set; }
+        }
 }

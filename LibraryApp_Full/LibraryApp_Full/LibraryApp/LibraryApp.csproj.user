@@ -5,6 +5,9 @@
     <Compile Update="BooksForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Borrow.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="LoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
